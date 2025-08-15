@@ -1,6 +1,6 @@
 # Documentation Index
 
-Welcome to the React MFE Template documentation! This wiki contains comprehensive guides and references for using and extending the template.
+Welcome to the React MFE Shell documentation! This wiki contains comprehensive guides and references for using and extending the shell.
 
 ## Main Documentation
 
@@ -42,9 +42,9 @@ npm run lint            # Lint code
 
 ## Additional Resources
 
-- [GitHub Repository](https://github.com/jonmatum/react-mfe-template)
-- [Issues & Bug Reports](https://github.com/jonmatum/react-mfe-template/issues)
-- [Contributing Guidelines](https://github.com/jonmatum/react-mfe-template/blob/main/CONTRIBUTING.md)
+- [GitHub Repository](https://github.com/jonmatum/react-mfe-shell)
+- [Issues & Bug Reports](https://github.com/jonmatum/react-mfe-shell/issues)
+- [Contributing Guidelines](https://github.com/jonmatum/react-mfe-shell/blob/main/CONTRIBUTING.md)
 
 ---
 
