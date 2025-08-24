@@ -2,21 +2,21 @@
 
 **Getting Started**
 - [Home](Home)
-- [Template Usage](Template-Usage)
-- [Quick Start](Quick-Start-Example)
-
-**Implementation**
 - [Implementation Guide](Implementation-Guide)
-- [Code Analysis](Code-Analysis)
+
+**Design System**
+- [Design Tokens](Design-Tokens)
+- [Live Demo](https://jonmatum.github.io/react-mfe-shell/)
+
+**Deployment**
+- [GitHub Pages Setup](GitHub-Pages-Setup)
 
 **Reference**
 - [Documentation Index](Documentation-Index)
 
 ---
 
-**Quick Commands**
+**Quick Install**
 ```bash
-npm run analyze
-npm run dev
-npm run build
+npm install @jonmatum/react-mfe-shell
 ```
